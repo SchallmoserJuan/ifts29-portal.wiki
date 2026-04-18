@@ -23,7 +23,7 @@ El proyecto usa una arquitectura **Headless CMS desacoplada**: el frontend consu
 ```
 ┌─────────────────┐         API (GROQ)        ┌─────────────────┐
 │                 │ ◄────────────────────────► │                 │
-│   Next.js 14    │                            │  Sanity Studio  │
+│   Next.js 16    │                            │  Sanity Studio  │
 │   (Frontend)    │                            │  (CMS / Admin)  │
 │                 │                            │                 │
 └────────┬────────┘                            └─────────────────┘
