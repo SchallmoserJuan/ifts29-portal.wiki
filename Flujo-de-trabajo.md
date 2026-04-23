@@ -6,6 +6,11 @@ Si no hay nada en Ready, hablá con Juan para que mueva issues del Backlog. No a
 ### 2. Creá tu rama desde develop
 Antes de tocar cualquier archivo, asegurate de estar en develop actualizado y crear tu rama de ahí.
 
+<img width="867" height="232" alt="image" src="https://github.com/user-attachments/assets/eb769757-84af-4bdf-82db-79aa73feb64e" />
+
+***
+
+
 ```bash
 # Asegurarte de tener develop al día
 git checkout develop
@@ -24,6 +29,9 @@ Nunca trabajes directo en develop ni en main. Si lo hacés, vas a pisar el traba
 
 ### 3. Trabajá y commiteá seguido
 Hacé commits pequeños y con mensajes descriptivos. Un commit por cada cambio lógico, no uno gigante al final con todo.
+
+
+
 
 ```bash
 # Formato recomendado para mensajes
@@ -69,3 +77,38 @@ git branch -d feat/modulo-noticias
 git push origin --delete feat/modulo-noticias
 ```
 _No mergees tu propio PR. Siempre que sea posible, que lo apruebe otra persona. Es el control de calidad mínimo del equipo._
+
+***
+
+# Resumiendo
+```bash
+# 1. Clonar el repo (primera vez)
+git clone https://github.com/SchallmoserJuan/ifts29-portal.git
+cd ifts29-portal
+
+# 2. Ir a develop
+git checkout develop
+
+# 3. Instalar dependencias
+npm install
+
+# 4. Crear su .env.local
+cp .env.example .env.local
+
+# 5. Levantar el proyecto
+npm run dev
+# Ir a http://localhost:3000 para ver el sitio
+# Ir a http://localhost:3000/admin para ver Payload (crear primer usuario)
+
+# 6. Crear su rama de trabajo (SIEMPRE desde develop)
+git checkout -b feat/nombre-del-issue
+
+# 7. Trabajar, commitear
+git add .
+git commit -m "feat: descripción del cambio"
+
+# 8. Push
+git push -u origin feat/nombre-del-issue
+
+# 9. Crear Pull Request en GitHub: feat/nombre-del-issue → develop
+```
