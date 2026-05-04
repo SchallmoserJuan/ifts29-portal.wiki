@@ -303,10 +303,10 @@ Ver la página [Flujo de trabajo](./flujo-de-trabajo) para el proceso completo p
 
 ### Pull Requests
 
-- Todo cambio entra por PR, nunca directo a `develop` ni a `main`
+- Todo cambio entra por PR, nunca directo a `main`
 - El PR debe referenciar el issue con `closes #N` en la descripción
 - Requiere al menos una aprobación antes de mergear
-- Juan José o Alvaro hacen el merge final
+- Juan hace el merge final
 
 ## Estructura del proyecto
 
