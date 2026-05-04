@@ -11,7 +11,7 @@ Página | Descripción
 -- | --
 [Flujo de trabajo](https://github.com/SchallmoserJuan/ifts29-portal/wiki/Flujo-de-trabajo)| Cómo trabajar con ramas, commits, PRs e issues
 Arquitectura del sistema | Stack tecnológico y decisiones de diseño
-Schemas de Sanity | Modelos de datos del CMS
+Schemas de Payload | Modelos de datos del CMS
 Módulos del sistema | Descripción funcional de cada sección
 Equipo y roles | Integrantes y responsabilidades
 Configuración local | Cómo correr el proyecto en tu máquina
@@ -21,9 +21,9 @@ Configuración local | Cómo correr el proyecto en tu máquina
 El proyecto usa una arquitectura **Headless CMS desacoplada**: el frontend consume datos del backend mediante API, sin estar acoplado a ningún servidor de contenidos tradicional.
 
 ```
-┌─────────────────┐         API (GROQ)        ┌─────────────────┐
+┌─────────────────┐         API (GROQ)         ┌─────────────────┐
 │                 │ ◄────────────────────────► │                 │
-│   Next.js 16    │                            │  Sanity Studio  │
+│   Next.js 16    │                            │  Payload CMS    │
 │   (Frontend)    │                            │  (CMS / Admin)  │
 │                 │                            │                 │
 └────────┬────────┘                            └─────────────────┘
@@ -48,7 +48,7 @@ El proyecto usa una arquitectura **Headless CMS desacoplada**: el frontend consu
 |---|---|---|
 | Framework | Next.js 14 (App Router) | Renderizado SSG/ISR, rutas dinámicas |
 | Estilos | Tailwind CSS | Diseño responsivo mobile-first |
-| CMS | Sanity.io | Gestión de contenidos, panel admin |
+| CMS | PayloadCMS | Gestión de contenidos, panel admin |
 | Hosting | Vercel | Deploy continuo desde `develop` |
 | Repositorio | GitHub | Control de versiones y PR reviews |
 | Diseño | Figma | Wireframes y sistema de diseño |
@@ -104,10 +104,10 @@ Los tipos de contenido definidos en Sanity Studio son los siguientes.
 | Módulo | Ruta | Estado | Issue |
 |---|---|---|---|
 | Home | `/` | 🟡 Pendiente | #5 |
-| Oferta académica | `/carreras` | 🔲 Pendiente | #6 |
-| Detalle de carrera | `/carreras/[slug]` | 🔲 Pendiente | #6 |
-| Noticias | `/noticias` | 🔲 Pendiente | #7 |
-| Artículo | `/noticias/[slug]` | 🔲 Pendiente | #7 |
+| Oferta académica | `/carreras` | 🟡 Pendiente | #6 |
+| Detalle de carrera | `/carreras/[slug]` | 🟡 Pendiente | #6 |
+| Noticias | `/noticias` | 🟢 Realizado | #7 |
+| Artículo | `/noticias/[slug]` | 🟢 Realizado | #7 |
 | Sección institucional | `/institucional` | 🔲 Pendiente | #9 |
 | Contacto | `/contacto` | 🔲 Pendiente | #10 |
 | Panel CMS (admin) | `/studio` | 🔲 Pendiente | #8 |
